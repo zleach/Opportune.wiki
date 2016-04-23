@@ -4,7 +4,7 @@
 This is the time it takes for the planet [[Athylia]] to make one complete orbit around the Athylian star.
 
 #### Nilo
-Each lya is divided into 4 equal parts called nilo. 
+Each lya is divided into 4 equal parts called nilo.
 
 Nilo are named after specific constellations: Pandectes, Aldeos, Mandragoras and Clepta.
 
