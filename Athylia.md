@@ -1,5 +1,3 @@
-## Athylia 
-
 ##### Orbital Characteristics
 
 Orbital Period |	1.17 Julian years (426.94 days)
