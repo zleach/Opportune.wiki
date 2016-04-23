@@ -1,5 +1,3 @@
-##### Orbital Characteristics
-
 Orbital Period |	1.17 Julian years (426.94 days)
 Orbital Eccentricity |	0.0247
 Length of Day |	1.99 days
