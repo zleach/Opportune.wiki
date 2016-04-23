@@ -1,16 +1,16 @@
-# Time
+## Time
 
-## Lya
+### Lya
 This is the time it takes for the planet [[Athylia]] to make one complete orbit around the Athylian star.
 
-## Nilo
+### Nilo
 Each lya is divided into four equal parts called nilo. Nilo are named sequentially after specific constellations: Pandectes, Aldeos, Mandragoras and Clepta.
 
 **In Use**
 
 When written or spoken, A nilo is always as associated with a lya. It is uncommon to see a nilo without its lya specified. For example, one would not simply say "in lya 1000" they would specify the nilo by appending its initial letter: "1000A" or by including the full name of the nilo as in "1000 Clepta"
 
-## Cycle
+### Cycle
 There are 214.54 cycles in each lya, with 53 or 54 cycles in each nilo.
 
 Nilo | Cycles
@@ -30,16 +30,16 @@ Depending on the context, a "cycle" may refer to a complete day/night cycle of t
 
 The full date is specified across the empire as "lya nilo, cycle". Example: 1025 Mandragoras, 54 When writing the current cycle and omitting the lya, it is written slightly different as "C1" or "Aldeos 50", with no separating comma. Many people abbreviate the nilo by using its corresponding initial letter, such as A,C,M or P.
 
-## Cano
+### Cano
 Each standard Athylian cycle is broken down into seven equal portions called cano.
 
-## Gesh
+### Gesh
 There are 54 gesh in each cano.
 
-## Ud
+### Ud
 There are 54 ud in each gesh.
 
-# Distance
+## Distance
 
 Solar distance (SD) - 247.85 million km / 1.65 AU
 One Solar Distance is equivalent to the perihelion of the planet Athylia, in the Athylia system.
@@ -47,14 +47,14 @@ One Solar Distance is equivalent to the perihelion of the planet Athylia, in the
 Lunar distance (LD) - 592,238.592 km
 The historically calculated distance of the first moon of Athylia. The actual distance varies slightly.
 
-# Gravity
+## Gravity
 
-# Weight
+## Weight
 
-# Temperature
+## Temperature
 gS - Galactic Standard 
 
-# Conversion Chart
+## Conversion Chart
 Unit | Conversion
 --- | ---
 Lya | 426.94 days
