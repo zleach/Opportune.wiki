@@ -4,14 +4,21 @@
 This is the time it takes for the planet [[Athylia]] to make one complete orbit around the Athylian star.
 
 #### Nilo
-Each lya is divided into 4 equal parts called nilo.
+Each lya is divided into 4 equal parts called nilo. Nilo are named after specific constellations: Pandectes, Aldeos, Mandragoras and Clepta.
 
-Nilo are named after specific constellations: Pandectes, Aldeos, Mandragoras and Clepta.
+**In Use**
 
 When written or spoken, A nilo is always as associated with a lya. It is uncommon to see a nilo without its lya specified. For example, one would not simply say "1000" they would specify the nilo by appending its initial letter: "1000A" or by including the full name of the nilo as in "1000 Clepta"
 
 #### Cycle
-There are 214.54 cycles in each lya. Pandectes and Aldeos have 53 cycles, while Mandragoras and Clepta both have 54 cycles.
+There are 214.54 cycles in each lya, with 53 or 54 cycles in each nilo.
+
+Nilo | Cycles
+--- | ---
+Pandectes | 53
+Aldeos | 54
+Mandragoras | 53
+Clepta | 54
 
 Clepta 54 is exactly 54.54 cycles long. This coincides with the Athylian new lya celebrations, giving Athylians extra time to celebrate each lya.
 
